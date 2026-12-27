@@ -1,0 +1,31 @@
+# Android and Gradle outputs
+.gradle/
+**/.gradle/
+build/
+**/build/
+local.properties
+**/local.properties
+app/google-services.json
+.idea/
+**/.idea/
+*.iml
+captures/
+**/.cxx/
+**/.externalNativeBuild/
+
+# ESP-IDF local configuration and downloaded/build artifacts
+DrWalls/sdkconfig
+DrWalls/sdkconfig.old
+DrWalls/sdkconfig.bak
+DrWalls/build/
+DrWalls/managed_components/
+DrWalls/.vscode/
+DrWalls/log*.txt
+DrWalls/csi_out.txt
+DrWalls/main/*.bak
+
+# Local signing keys and machine-specific files
+*.jks
+*.keystore
+.DS_Store
+Thumbs.db
